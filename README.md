@@ -2,7 +2,7 @@
 
 # Kauã Caldeira Biscalchini
 
-**Tecnologia • Automação • Soluções digitais**
+**Tecnologia • Automação • Inteligência Artificial • Soluções digitais**
 
 ![Kadron Tech](https://img.shields.io/badge/KADRON-TECH-C80313?style=for-the-badge&labelColor=07090D)
 [![GitHub](https://img.shields.io/badge/GitHub-Kaua469-07090D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kaua469)
@@ -15,11 +15,14 @@
 
 Sou Kauã Caldeira Biscalchini e atuo na criação de soluções digitais, com foco em automação de processos, integração de ferramentas, aplicações web e gestão de dados. Na **Kadron Tech**, busco unir tecnologia, organização e funcionalidade para transformar ideias em projetos úteis e eficientes.
 
+Atualmente, estou realizando um curso de Inteligência Artificial, ampliando meus conhecimentos sobre a aplicação de IA em soluções digitais e automação.
+
 ## Áreas de atuação
 
 - Desenvolvimento web e sistemas de gestão
 - Aplicações SaaS e integrações entre plataformas
 - Automação de processos e fluxos de trabalho
+- Inteligência Artificial aplicada a soluções digitais (em formação)
 - Interfaces modernas e responsivas
 
 ## Conhecimentos e ferramentas
@@ -45,6 +48,10 @@ Sou Kauã Caldeira Biscalchini e atuo na criação de soluções digitais, com f
 ![Evolution API](https://img.shields.io/badge/Evolution%20API-C80313?style=for-the-badge)
 
 </div>
+
+### Inteligência Artificial
+
+![Inteligência Artificial](https://img.shields.io/badge/Intelig%C3%AAncia%20Artificial-Em%20forma%C3%A7%C3%A3o-C80313?style=for-the-badge&labelColor=07090D)
 
 Meu foco é aplicar esses conhecimentos na criação de soluções digitais, automações, integração de serviços e publicação de aplicações. Os projetos do portfólio podem utilizar outras tecnologias, que não representam necessariamente conhecimentos de programação que possuo.
 
