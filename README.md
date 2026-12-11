@@ -2,7 +2,7 @@
 
 # Kauã Caldeira Biscalchini
 
-**Desenvolvimento de software • Empreendedorismo • Soluções digitais**
+**Tecnologia • Automação • Soluções digitais**
 
 ![Kadron Tech](https://img.shields.io/badge/KADRON-TECH-C80313?style=for-the-badge&labelColor=07090D)
 [![GitHub](https://img.shields.io/badge/GitHub-Kaua469-07090D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kaua469)
@@ -13,7 +13,7 @@
 
 ## Sobre mim
 
-Sou Kauã Caldeira Biscalchini e atuo no desenvolvimento de soluções digitais, com foco em aplicações web, sistemas de gestão e automação de processos. Na **Kadron Tech**, busco unir tecnologia, organização e funcionalidade para transformar ideias em projetos úteis e eficientes.
+Sou Kauã Caldeira Biscalchini e atuo na criação de soluções digitais, com foco em automação de processos, integração de ferramentas, aplicações web e gestão de dados. Na **Kadron Tech**, busco unir tecnologia, organização e funcionalidade para transformar ideias em projetos úteis e eficientes.
 
 ## Áreas de atuação
 
@@ -22,23 +22,31 @@ Sou Kauã Caldeira Biscalchini e atuo no desenvolvimento de soluções digitais,
 - Automação de processos e fluxos de trabalho
 - Interfaces modernas e responsivas
 
-## Tecnologias e ferramentas
+## Conhecimentos e ferramentas
+
+### Desenvolvimento e banco de dados
 
 <div align="center">
 
-![Next.js](https://img.shields.io/badge/Next.js-07090D?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-07090D?style=for-the-badge&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-07090D?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-07090D?style=for-the-badge&logo=javascript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-C80313?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-C80313?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-C80313?style=for-the-badge&logo=supabase&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-C80313?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-07090D?style=for-the-badge&logo=n8n&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-07090D?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-07090D?style=for-the-badge&logo=git&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-07090D?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-07090D?style=for-the-badge&logo=css&logoColor=white)
+![Python](https://img.shields.io/badge/Python-07090D?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-07090D?style=for-the-badge)
 
 </div>
+
+### Automação, integrações e publicação
+
+<div align="center">
+
+![n8n](https://img.shields.io/badge/n8n-C80313?style=for-the-badge&logo=n8n&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-C80313?style=for-the-badge&logo=vercel&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-C80313?style=for-the-badge&logo=supabase&logoColor=white)
+![Evolution API](https://img.shields.io/badge/Evolution%20API-C80313?style=for-the-badge)
+
+</div>
+
+Meu foco é aplicar esses conhecimentos na criação de soluções digitais, automações, integração de serviços e publicação de aplicações. Os projetos do portfólio podem utilizar outras tecnologias, que não representam necessariamente conhecimentos de programação que possuo.
 
 ## Projetos em destaque
 
