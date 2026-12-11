@@ -60,7 +60,6 @@ Meu foco é aplicar esses conhecimentos na criação de soluções digitais, aut
 | Projeto | Descrição |
 | :--- | :--- |
 | [Kadron Tech](https://github.com/Kaua469/kadron-tech) | Site institucional e presença digital da Kadron. |
-| [Kadron Finance](https://github.com/Kaua469/Planilha-financeira-) | Sistema SaaS de gestão financeira pessoal e corporativa. |
 | Garagem do Frango | Plataforma de pedidos e gestão comercial. |
 | Kadron Automações | Documentação técnica e referências de automação com n8n. |
 
